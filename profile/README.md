@@ -7,6 +7,6 @@ The program is tackling one of horticulture’s most costly and persistent probl
 
 We validate, operate and benchmark the following platforms at real commercial sites:
 
-- FarmDroid
-- Ecorobitix ARA Precision 
-- Carbon Robotics Laser G2
+- [FarmDroid FD20 Planter-Weeder](https://www.farmtechaustralia.com.au/equipment/farmdroid/)
+- [Ecorobotix ARA Precision Sprayer](https://www.farmtechaustralia.com.au/equipment/ecorobotix/)
+- [Carbon Robotics G2 Laser Weeder](https://www.farmtechaustralia.com.au/equipment/laser-weeder/)
